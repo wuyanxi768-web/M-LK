@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://wuyanxi768-web.github.io/M-LK/sitemap.xml
